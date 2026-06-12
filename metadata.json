@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise ERP & Delivery Platform",
+  "description": "A comprehensive Enterprise ERP, CRM, and Project Delivery platform designed for a 300-400 employee hybrid software company to coordinate sales, delivery, resources, HR, release management, support, and finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
